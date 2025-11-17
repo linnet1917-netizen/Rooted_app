@@ -1,0 +1,20 @@
+name: rooted
+description: Rooted - Bible-based daily affirmations app with journaling, timer, and notifications.
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  google_mobile_ads: ^2.3.0
+  shared_preferences: ^2.0.15
+  flutter_local_notifications: ^13.0.0
+  intl: ^0.18.0
+  share_plus: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
